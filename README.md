@@ -1,5 +1,9 @@
 # ONKEY: A 3D-Printed ESP32 Virtual Pet
 
+<img width="180" height="300" alt="WhatsApp Image 2026-12-08 at 3 19 51 PM" src="https://github.com/user-attachments/assets/1c24f9f2-4232-4de2-a41f-4c6d8ab0d5c6" />
+<img width="179" height="300" alt="WhatsApp Image 2026-12-08 at 3 19 51 PM1" src="https://github.com/user-attachments/assets/8101da7c-29ae-434e-b12d-216aad188515" />
+
+
 <img width="57" height="32" alt="happy onkey inverse" src="https://github.com/user-attachments/assets/706758c5-6f06-41b8-aa9e-c01a3a0e773d" />
 
 ONKEY is a physical, wearable digital pet built entirely from scratch. Inspired by the classic Tamagotchi, it runs on modern IoT architecture. Cramming a 24/7 game into a tiny 3D-printed box meant getting creative with power management, hardware space, and firmware logic.
@@ -27,7 +31,7 @@ To make this pocket-sized, every millimeter of space and milliamp of power matte
 Because the ESP32's USB port is physically blocked by the enclosure, all firmware updates post-assembly must be done Over-The-Air (OTA).
 
 1. In Arduino IDE, select **Sketch > Export compiled Binary**.
-2. Wake up ONKEY and input the Admin sequence: **Press SELECT 3 times, press BACK 4 times, press SCROLL 5 times**.
+2. Wake up ONKEY and input the Admin sequence: **Press SELECT 3 times, press and hold BACK for 10 seconds**.
 3. In the Admin Menu, select **Upload OTA**.
 4. Connect your PC/Phone to the **ONKEY_UPDATE** Wi-Fi access point.
 5. Navigate to `http://192.168.4.1` in your browser and upload the `.bin` file.
